@@ -1,0 +1,46 @@
+*******************************************************
+Fortune Street main.dol Editing Guide (Tabular Portion)
+*******************************************************
+
+The long-awaited sequel! This is where all the main.dol edits that the Custom Street modding community has discovered so far are located. If you haven't read the written portion of this guide yet, [please click here to do so before you continue.](Insert Link Here) The written portion contains important information about the main.dol editing process.
+
+Table of Contents
+#################
+
+[General Purpose Edits](Insert Link Here)
+
+[Vacant Land](Insert Link Here)
+
+[Casino Games](Insert Link Here)
+
+[Character UI Colors](Insert Link Here)
+
+[Tour Mode](Insert Link Here)
+
+[Venture Cards](Insert Link Here)
+
+General Purpose Edits
+#####################
+
+These main.dol edits do not fall under any of the other categories listed in the table of contents. . Some of them are very specific, while others customize the broader experience of the game.
+
++--------------+--------+-----------------------------------------------+-----------------------------------------------+
+| Name of Edit | Offset |                 Original Bytes                |                 Patched Bytes                 |
++==============+========+===============================================+===============================================+
+| body row 1   |0020BD98|3C 80 80 43 54 60 18 38 38 84 69 00 7C 64 00 6E|3C 60 FF FF 60 63 FF FF 3C 80 FF FF 60 84 FF FF|
+|              |        |80 84 00 04                                    |60 00 00 00                                    |
++--------------+--------+-----------------------------------------------+-----------------------------------------------+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
