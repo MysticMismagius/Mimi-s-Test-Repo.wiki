@@ -7,7 +7,7 @@ By MysticMismagius
 
 With codes from Deflaktor, Nikkums, and Noah Schroeder
 
-The tabular portion of the Fortune Street main.dol editing guide is where all the main.dol edits that the Custom Street modding community has discovered so far are located. Unfortunately, Github refuses to render the entire thing in one wiki page on my computer. Thus, the tabular portion of the guide will be split into multiple parts. Part 1, which you are reading right now, is dedicated to general purpose edits and vacant land.
+Now that you know how to edit the main.dol, it's time to go over what can be changed. The tabular portion of the Fortune Street main.dol editing guide is where all the main.dol edits that the Custom Street modding community has discovered so far are located. Unfortunately, Github refuses to render the entire thing in one wiki page on my computer. Thus, the tabular portion of the guide will be split into multiple parts. Part 1, which you are reading right now, is dedicated to general purpose edits and vacant land.
 
 If you haven't read the written portion of this guide yet, `please click here to do so before you continue. <https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Fortune-Street-main.dol-Editing-Guide-(Written-Portion)>`_ The written portion contains important information about the main.dol editing process.
 
