@@ -1,6 +1,9 @@
 Welcome to the Mimi-s-Test-Repo wiki!
 I'm testing CSV pages and shit
 
+
+
+
 Name of Edit,Offset,Original Bytes,Patched Bytes,Notes,Author
 Unlock All Characters from Boot Up,0020BD98,3C 80 80 43 54 60 18 38 38 84 69 00 7C 64 00 6E 80 84 00 04,3C 60 FF FF 60 63 FF FF 3C 80 FF FF 60 84 FF FF 60 00 00 00,This code only bypasses the check that blocks access to characters that are normally locked. Your trophy case won’t display the characters as unlocked unless you complete the tournaments.,Noah Schroeder
 Change Auction Timer,004A9213,05,??,"Set the patch to however many units (I can't call them seconds) long you want the timer to be, in hexadecimal.",Noah Schroeder
