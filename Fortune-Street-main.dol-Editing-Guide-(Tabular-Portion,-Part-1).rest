@@ -1,8 +1,15 @@
-*******************************************************
-Fortune Street main.dol Editing Guide (Tabular Portion)
-*******************************************************
+***************************************************************
+Fortune Street main.dol Editing Guide (Tabular Portion, Part 1)
+***************************************************************
 
-The long-awaited sequel! This is where all the main.dol edits that the Custom Street modding community has discovered so far are located. If you haven't read the written portion of this guide yet, `please click here to do so before you continue. <https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Fortune-Street-main.dol-Editing-Guide-(Written-Portion)>` The written portion contains important information about the main.dol editing process.
+By MysticMismagius
+##################
+
+With codes from Deflaktor, Nikkums, and Noah Schroeder
+
+The tabular portion of the Fortune Street main.dol editing guide is where all the main.dol edits that the Custom Street modding community has discovered so far are located. Unfortunately, Github refuses to render the entire thing in one wiki page on my computer. Thus, the tabular portion of the guide will be split into multiple parts. Part 1, which you are reading right now, is dedicated to general purpose edits and vacant land.
+
+If you haven't read the written portion of this guide yet, `please click here to do so before you continue. <https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Fortune-Street-main.dol-Editing-Guide-(Written-Portion)>`_ The written portion contains important information about the main.dol editing process.
 
 *****************
 Table of Contents
@@ -25,36 +32,6 @@ Table of Contents
   `Estate Agency`_
 
   `3-Star Shop`_
-
-`Casino Games`_
-
-  `Round the Blocks`_
-
-  `Memory Block`_
-
-  `Dart of Gold`_
-
-  `Slurpodrome`_
-
-`Character UI Colors`_
-
-  `Adjust Colors in the UI`_
-
-  `Who Gets What Colors?`_
-
-`Tour Mode`_
-  
-  `Standard Mode`_
-
-  `Easy Mode`_
-
-`Venture Cards`_
-
-  `Effects of Venture Cards`_
-
-  `Venture Card Deck, Standard Mode`_
-
-  `Venture Card Deck, Easy Mode`_
 
 `External Links`_
 
@@ -271,75 +248,28 @@ Estate Agency
 |Base Rent Price       |        |                                               |                                               |                                                                                              |                 |
 +----------------------+--------+-----------------------------------------------+-----------------------------------------------+----------------------------------------------------------------------------------------------+-----------------+
 
-************
-Casino Games
-************
+**************
+External Links
+**************
 
-Round the Blocks
-################
+`The Written Portion of the Fortune Street main.dol Editing Guide <https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Fortune-Street-main.dol-Editing-Guide-(Written-Portion)>`_
 
-+----------------------+--------+-----------------------------------------------+-----------------------------------------------+----------------------------------------------------------------------------------------------+-----------------+
-|     Name of Edit     | Offset |                 Original Bytes                |                 Patched Bytes                 |                                             Notes                                            |      Author     |
-+======================+========+===============================================+===============================================+==============================================================================================+=================+
-|Change Prize from a   |000C49BA|01 F4                                          |?? ??                                          |Remember that Round the Blocks doles out this prize as a multiple of the winner's level.      |- Noah Schroeder |
-|Row of Lucky 7s       +--------+-----------------------------------------------+-----------------------------------------------+These three values should all be the same.                                                    |                 |
-|                      |000E9A2E|01 F4                                          |?? ??                                          |                                                                                              |                 |
-|                      +--------+-----------------------------------------------+-----------------------------------------------+                                                                                              |                 |
-|                      |000E9AEA|01 F4                                          |?? ??                                          |                                                                                              |                 |
-+----------------------+--------+-----------------------------------------------+-----------------------------------------------+----------------------------------------------------------------------------------------------+-----------------+
+Part 2, dedicated to Casino/Arcade games and Character UI colors, will be out soon. When it is ready, this text will link to that page.
 
-Memory Block
-############
+Part 3, dedicated to Tour Mode and Venture cards, will be out soon. When it is ready, this text will link to that page.
 
+`Online Hexadecimal Calculator <https://www.calculator.net/hex-calculator.html>`_
 
-+----------------------+--------+-----------------------------------------------+-----------------------------------------------+----------------------------------------------------------------------------------------------+-----------------+
-|     Name of Edit     | Offset |                 Original Bytes                |                 Patched Bytes                 |                                             Notes                                            |      Author     |
-+======================+========+===============================================+===============================================+==============================================================================================+=================+
-|Change Prize from a   |000EA73E|00 0A                                          |?? ??                                          |Remember that this is a multiplier per level. Both of these values should be the same.        |- Noah Schroeder |
-|Coin                  +--------+-----------------------------------------------+-----------------------------------------------+                                                                                              |                 |
-|                      |000EA89E|00 0A                                          |?? ??                                          |                                                                                              |                 |
-+----------------------+--------+-----------------------------------------------+-----------------------------------------------+----------------------------------------------------------------------------------------------+-----------------+
-|Change Prize From a   |000EA8C2|00 0A                                          |?? ??                                          |Make sure to change the ui_message.en.csv file, so the game doesn't lie to the players when   |- Noah Schroeder |
-|Stock                 |        |                                               |                                               |they win a prize.                                                                             |                 |
-+----------------------+--------+-----------------------------------------------+-----------------------------------------------|                                                                                              +-----------------+
-|Change Prize From a   |000EA8D2|00 0A                                          |?? ??                                          |                                                                                              |- Noah Schroeder |
-|1-Up Mushroom         |        |                                               |                                               |                                                                                              |                 |
-+----------------------+--------+-----------------------------------------------+-----------------------------------------------+----------------------------------------------------------------------------------------------+-----------------+
+`Deflaktor's Fortune Street Address Calculator <https://fortunestreetmodding.github.io/calculator>`_
 
-Dart of Gold
-############
+`Magic Number/Shift Generator <https://web.archive.org/web/20170414211927/http://www.hackersdelight.org/magic.htm>`_
 
-+----------------------+--------+-----------------------------------------------+-----------------------------------------------+----------------------------------------------------------------------------------------------+-----------------+
-|     Name of Edit     | Offset |                 Original Bytes                |                 Patched Bytes                 |                                             Notes                                            |      Author     |
-+======================+========+===============================================+===============================================+==============================================================================================+=================+
-|Change Prize from 1   |0013917E|00 0A                                          |?? ??                                          |Remember that this is a multiplier per level. Both of these values should be the same.        |- Noah Schroeder |
-|Coin                  +--------+-----------------------------------------------+-----------------------------------------------+                                                                                              |                 |
-|                      |00139D9E|00 0A                                          |?? ??                                          |                                                                                              |                 |
-+----------------------+--------+-----------------------------------------------+-----------------------------------------------+----------------------------------------------------------------------------------------------+-----------------+
-|Change Prize from 3   |0013918E|00 1E                                          |?? ??                                          |Remember that this is a multiplier per level. Both of these values should be the same.        |- Noah Schroeder |
-|Coins                 +--------+-----------------------------------------------+-----------------------------------------------+                                                                                              |                 |
-|                      |00139DB6|00 1E                                          |?? ??                                          |                                                                                              |                 |
-+----------------------+--------+-----------------------------------------------+-----------------------------------------------+----------------------------------------------------------------------------------------------+-----------------+
-|Change Prize from a   |0013919E|00 64                                          |?? ??                                          |Remember that this is a multiplier per level. Both of these values should be the same.        |- Noah Schroeder |
-|Treasure Chest        +--------+-----------------------------------------------+-----------------------------------------------+                                                                                              |                 |
-|                      |00139DCE|00 64                                          |?? ??                                          |                                                                                              |                 |
-+----------------------+--------+-----------------------------------------------+-----------------------------------------------+----------------------------------------------------------------------------------------------+-----------------+
+`Unused Character Color Textures <https://mega.nz/folder/X3AW2Ryb#PT0GwIkc3XQqBxbwOYzTNQ>`_
 
-Slurpodrome
-###########
+Google Office versions of the Fortune Street main.dol Editing Guide:
 
-+----------------------+--------+-----------------------------------------------+-----------------------------------------------+----------------------------------------------------------------------------------------------+-----------------+
-|     Name of Edit     | Offset |                 Original Bytes                |                 Patched Bytes                 |                                             Notes                                            |      Author     |
-+======================+========+===============================================+===============================================+==============================================================================================+=================+
-|Change Gold Earned per|004AD49F|00 00 00 00 00 14                              |00 00 00 00 ?? ??                              |For Standard Mode                                                                             |- MysticMismagius|
-|Coin Picked Up in     +--------+-----------------------------------------------+-----------------------------------------------+----------------------------------------------------------------------------------------------+- Nikkums        |
-|Chests                |004AD4A3|                                               |00 00 00 00 ?? ??                              |For Easy Mode                                                                                 |                 |
-+----------------------+--------+-----------------------------------------------+-----------------------------------------------+----------------------------------------------------------------------------------------------+-----------------+
-|Change Prize for      |004AD4A7|                                               |00 00 ?? ??                                    |For Standard Mode. Remember that this is a multiplier per the initiator's level.              |- MysticMismagius|                                                                                                                                 
-|Choosing the Winning  +--------+-----------------------------------------------+-----------------------------------------------+----------------------------------------------------------------------------------------------+- Nikkums        |
-|Slime                 |004AD4AB|                                               |00 00 ?? ??                                    |For Easy Mode. Remember that this is a multiplier per the initiator's level.                  |                 |
-+----------------------+--------+-----------------------------------------------+-----------------------------------------------+----------------------------------------------------------------------------------------------+-----------------+
-|Change Speed of Race  |004AD484|44 07 00 00                                    |?? ?? 00 00                                    |A higher value slows the race down, while a lower value speeds the race up. 43 80 00 00       |- MysticMismagius|
-|                      |        |                                               |                                               |roughly halves the length of the race, while 41 00 00 00 is the fastest the race can go while |- Nikkums        |
-|                      |        |                                               |                                               |still having a random winner. Any faster, and the orange slime (Slime 1) will always win.     |                 |
-+----------------------+--------+-----------------------------------------------+-----------------------------------------------+----------------------------------------------------------------------------------------------+-----------------+
+  `Written Portion <https://docs.google.com/document/d/1vDBL0TyIq_PAD1NNEaOFKdGbjOCVWnKQlcaKklx-ZeQ>`_
+
+  `Tabular Portion <https://docs.google.com/document/d/1vDBL0TyIq_PAD1NNEaOFKdGbjOCVWnKQlcaKklx-ZeQ>`_
+
+`Custom Street Discord Server <https://discord.com/invite/DE9Hn7T>`_
