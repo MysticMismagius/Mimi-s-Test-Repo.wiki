@@ -526,3 +526,25 @@ Who Gets What Colors?
 +----------------------+--------+-----------------------------------------------+-----------------------------------------------+                                                                                              +-----------------+
 |Burgundy (Unused)     |00423F08|00 0F 03 E8 00 00 03 84 00 03 03 20 00 02 02 BC|00 WW 03 E8 00 XX 03 84 00 YY 03 20 00 ZZ 02 BC|                                                                                              |- MysticMismagius|
 +----------------------+--------+-----------------------------------------------+-----------------------------------------------+----------------------------------------------------------------------------------------------+-----------------+
+
+**************
+External Links
+**************
+
+`The Written Portion of the Fortune Street main.dol Editing Guide on this Wiki <https://github.com/FortuneStreetModding/FortuneAvenue/wiki/Fortune-Street-main.dol-Editing-Guide-(Written-Portion)>`_
+
+`Online Hexadecimal Calculator <https://www.calculator.net/hex-calculator.html>`_
+
+`Deflaktor's Fortune Street Address Calculator <https://fortunestreetmodding.github.io/calculator>`_
+
+`Magic Number/Shift Generator <https://web.archive.org/web/20170414211927/http://www.hackersdelight.org/magic.htm>`_
+
+`Unused Character Color Textures <https://mega.nz/folder/X3AW2Ryb#PT0GwIkc3XQqBxbwOYzTNQ>`_
+
+Google Office versions of the Fortune Street main.dol Editing Guide:
+
+  `Written Portion <https://docs.google.com/document/d/1vDBL0TyIq_PAD1NNEaOFKdGbjOCVWnKQlcaKklx-ZeQ>`_
+
+  `Tabular Portion <https://docs.google.com/document/d/1vDBL0TyIq_PAD1NNEaOFKdGbjOCVWnKQlcaKklx-ZeQ>`_
+
+`Custom Street Discord Server <https://discord.com/invite/DE9Hn7T>`_
