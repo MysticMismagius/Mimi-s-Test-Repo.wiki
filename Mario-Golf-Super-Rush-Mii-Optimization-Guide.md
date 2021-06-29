@@ -39,6 +39,20 @@ In medicine, atrophy refers to the gradual decay of muscles and organs, usually 
 
 Fortunately, the atrophy of each stat is consistent, so there is a specific amount of skill points you can add to these stats to ensure your Mii’s Speed, Control, and Spin end up at the desired value.
 
+Stat|Skill Points Required|Notes
+----|:-------------------:|-----
+Stamina|14|
+Speed|17|
+Control|14:
+Spin (Max)|17|10/10 Spin stat
+Spin (1 twist)|0|
+Spin (2 twist)|13|4/10 Spin stat
+Spin (3 twist)|14|6/10 Spin stat
+Spin (4 twist)|15(???)|8/10 Spin stat
+Power (Max)|99|360 yard drive
+Power (with 10/10 Control/Spin)|68|
+Power (with all other stats maxed)|37|257 yard drive
+
 # General Optimization Tips
 
 
