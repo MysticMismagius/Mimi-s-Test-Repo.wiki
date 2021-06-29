@@ -17,9 +17,9 @@
 
 Throughout Adventure Mode, your Mii will gain EXP, level up, and increase its stats. This guide focuses on ways to optimize your Mii’s stats, to create the best Mii possible.
 
-How Miis’ Stats Work in Mario Golf Super Rush
+# How Miis’ Stats Work in Mario Golf Super Rush
 
-    ## Basic Stat Breakdown
+## Basic Stat Breakdown
 
 Every time a Mii levels up, they will gain a skill point that can be used to boost any of their stats. Miis, like other characters in *Mario Golf Super Rush,* have 5 stats: Power, Stamina, Speed, Control, and Spin. Each stat controls the following factors of play:
 
